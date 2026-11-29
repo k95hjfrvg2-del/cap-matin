@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-11-29",
+  "title": "Dimanche 29 novembre : volcans, Narnia et pôle Sud",
+  "summary": "L'Espagne aux urnes, la Chaîne des Puys saluée, le naufrage du Drummond Castle, la lingue franche, C. S. Lewis, Byrd au pôle Sud et Pascal.",
+  "bytes": 3085053,
+  "duration": 386
+ },
+ {
   "date": "2026-11-28",
   "title": "Samedi 28 novembre : Magellan, Lully et la barbue",
   "summary": "Violences contre les élus, sommet européen sans accord, forêts qui renaissent, Magellan découvre le Pacifique, la barbue, Lully et le vote des femmes en Nouvelle-Zélande.",
@@ -201,12 +208,5 @@
   "summary": "Mobilisation contre la vie chère, bénéfice record de TotalEnergies, Bukayo Saka récompensé, la traversée d'Alain Bombard, le maquereau, Houdini, Galilée et Kierkegaard.",
   "bytes": 3031554,
   "duration": 379
- },
- {
-  "date": "2026-10-30",
-  "title": "Vendredi 30 octobre : Welles, Ali et le Saint-Pierre",
-  "summary": "Pétrole moins cher, départ de Christine Lagarde, une couveuse qu'on porte sur soi, le naufrage du Pourquoi-Pas ?, le Saint-Pierre, La Guerre des mondes et le combat du siècle à Kinshasa.",
-  "bytes": 3042003,
-  "duration": 380
  }
 ]
