@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "Lundi 30 novembre : l'Espagne bascule à droite",
+  "summary": "L'Espagne vote à droite, le budget au Sénat, une peau artificielle pour les grands brûlés, Jeanne Baret autour du monde, la seiche, Oscar Wilde et le premier match de football international.",
+  "bytes": 3071052,
+  "duration": 384
+ },
+ {
   "date": "2026-11-29",
   "title": "Dimanche 29 novembre : volcans, Narnia et pôle Sud",
   "summary": "L'Espagne aux urnes, la Chaîne des Puys saluée, le naufrage du Drummond Castle, la lingue franche, C. S. Lewis, Byrd au pôle Sud et Pascal.",
@@ -201,12 +208,5 @@
   "summary": "Toussaint ensoleillée, départ de la Route du Rhum, Florence Arthaud, la vieille, la chapelle Sixtine, Lisbonne 1755 et Voltaire.",
   "bytes": 3027793,
   "duration": 378
- },
- {
-  "date": "2026-10-31",
-  "title": "Samedi 31 octobre : Bombard, Houdini et maquereau",
-  "summary": "Mobilisation contre la vie chère, bénéfice record de TotalEnergies, Bukayo Saka récompensé, la traversée d'Alain Bombard, le maquereau, Houdini, Galilée et Kierkegaard.",
-  "bytes": 3031554,
-  "duration": 379
  }
 ]
