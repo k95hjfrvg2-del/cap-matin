@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Mon, 30 Nov 2026 03:56:18 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 04:15:39 +0000</lastBuildDate>
+  <item>
+   <title>Mardi 1er décembre : Orsay, haddock et Rosa Parks</title>
+   <description>Sarkozy condamné en appel, hausse du Smic, de l'eau pour des écoles du Congo, le sauvetage d'Isabelle Autissier, l'églefin et la naissance du musée d'Orsay.</description>
+   <itunes:summary>Sarkozy condamné en appel, hausse du Smic, de l'eau pour des écoles du Congo, le sauvetage d'Isabelle Autissier, l'églefin et la naissance du musée d'Orsay.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-01.mp3" length="3009403" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-01</guid>
+   <pubDate>Tue, 01 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>376</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Lundi 30 novembre : l'Espagne bascule à droite</title>
    <description>L'Espagne vote à droite, le budget au Sénat, une peau artificielle pour les grands brûlés, Jeanne Baret autour du monde, la seiche, Oscar Wilde et le premier match de football international.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-02</guid>
    <pubDate>Mon, 02 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>412</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Dimanche 1er novembre : la Route du Rhum s'élance</title>
-   <description>Toussaint ensoleillée, départ de la Route du Rhum, Florence Arthaud, la vieille, la chapelle Sixtine, Lisbonne 1755 et Voltaire.</description>
-   <itunes:summary>Toussaint ensoleillée, départ de la Route du Rhum, Florence Arthaud, la vieille, la chapelle Sixtine, Lisbonne 1755 et Voltaire.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-01.mp3" length="3027793" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-01</guid>
-   <pubDate>Sun, 01 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>378</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

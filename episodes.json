@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-01",
+  "title": "Mardi 1er décembre : Orsay, haddock et Rosa Parks",
+  "summary": "Sarkozy condamné en appel, hausse du Smic, de l'eau pour des écoles du Congo, le sauvetage d'Isabelle Autissier, l'églefin et la naissance du musée d'Orsay.",
+  "bytes": 3009403,
+  "duration": 376
+ },
+ {
   "date": "2026-11-30",
   "title": "Lundi 30 novembre : l'Espagne bascule à droite",
   "summary": "L'Espagne vote à droite, le budget au Sénat, une peau artificielle pour les grands brûlés, Jeanne Baret autour du monde, la seiche, Oscar Wilde et le premier match de football international.",
@@ -201,12 +208,5 @@
   "summary": "Rentrée, pompier blessé près de Marseille, Israël sans majorité, les puffins de Corvo, la Route du Rhum, Tabarly en 1964, le turbot, la BBC en 1936, Marie-Antoinette et Camus.",
   "bytes": 3299466,
   "duration": 412
- },
- {
-  "date": "2026-11-01",
-  "title": "Dimanche 1er novembre : la Route du Rhum s'élance",
-  "summary": "Toussaint ensoleillée, départ de la Route du Rhum, Florence Arthaud, la vieille, la chapelle Sixtine, Lisbonne 1755 et Voltaire.",
-  "bytes": 3027793,
-  "duration": 378
  }
 ]
