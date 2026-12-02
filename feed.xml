@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Tue, 01 Dec 2026 04:15:39 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 03:58:54 +0000</lastBuildDate>
+  <item>
+   <title>Mercredi 2 décembre : le mystère de la Mary Celeste</title>
+   <description>Macron et la présidentielle, Kim Jong-un à Pékin, des forêts restaurées, la pointe du Raz labellisée, la Mary Celeste, la dorade rose, Maria Callas, trois films et le sacre de Napoléon.</description>
+   <itunes:summary>Macron et la présidentielle, Kim Jong-un à Pékin, des forêts restaurées, la pointe du Raz labellisée, la Mary Celeste, la dorade rose, Maria Callas, trois films et le sacre de Napoléon.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-02.mp3" length="3302183" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-02</guid>
+   <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>413</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mardi 1er décembre : Orsay, haddock et Rosa Parks</title>
    <description>Sarkozy condamné en appel, hausse du Smic, de l'eau pour des écoles du Congo, le sauvetage d'Isabelle Autissier, l'églefin et la naissance du musée d'Orsay.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-03</guid>
    <pubDate>Tue, 03 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>391</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Lundi 2 novembre : Tabarly, turbot et Sisyphe</title>
-   <description>Rentrée, pompier blessé près de Marseille, Israël sans majorité, les puffins de Corvo, la Route du Rhum, Tabarly en 1964, le turbot, la BBC en 1936, Marie-Antoinette et Camus.</description>
-   <itunes:summary>Rentrée, pompier blessé près de Marseille, Israël sans majorité, les puffins de Corvo, la Route du Rhum, Tabarly en 1964, le turbot, la BBC en 1936, Marie-Antoinette et Camus.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-02.mp3" length="3299466" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-02</guid>
-   <pubDate>Mon, 02 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>412</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

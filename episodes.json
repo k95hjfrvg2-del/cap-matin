@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "Mercredi 2 décembre : le mystère de la Mary Celeste",
+  "summary": "Macron et la présidentielle, Kim Jong-un à Pékin, des forêts restaurées, la pointe du Raz labellisée, la Mary Celeste, la dorade rose, Maria Callas, trois films et le sacre de Napoléon.",
+  "bytes": 3302183,
+  "duration": 413
+ },
+ {
   "date": "2026-12-01",
   "title": "Mardi 1er décembre : Orsay, haddock et Rosa Parks",
   "summary": "Sarkozy condamné en appel, hausse du Smic, de l'eau pour des écoles du Congo, le sauvetage d'Isabelle Autissier, l'églefin et la naissance du musée d'Orsay.",
@@ -201,12 +208,5 @@
   "summary": "Mobilisation en France, élections de mi-mandat aux États-Unis, Oxford Street piétonne, la sonde Hera, la Route du Rhum, le phare de la Jument, la lotte, Matisse, Laïka et Nietzsche.",
   "bytes": 3124759,
   "duration": 391
- },
- {
-  "date": "2026-11-02",
-  "title": "Lundi 2 novembre : Tabarly, turbot et Sisyphe",
-  "summary": "Rentrée, pompier blessé près de Marseille, Israël sans majorité, les puffins de Corvo, la Route du Rhum, Tabarly en 1964, le turbot, la BBC en 1936, Marie-Antoinette et Camus.",
-  "bytes": 3299466,
-  "duration": 412
  }
 ]
