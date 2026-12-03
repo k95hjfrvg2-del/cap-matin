@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Wed, 02 Dec 2026 03:58:54 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 04:04:35 +0000</lastBuildDate>
+  <item>
+   <title>Jeudi 3 décembre : le Belem et le saumon</title>
+   <description>Le jour de naissance de Pépé, le budget au Sénat, Israël, un gène du lichen contre la sécheresse, Benjamin Lacombe à Paris, le Belem sauvé de la montagne Pelée, le saumon atlantique, Joseph Conrad, la première greffe de cœur et La Bruyère.</description>
+   <itunes:summary>Le jour de naissance de Pépé, le budget au Sénat, Israël, un gène du lichen contre la sécheresse, Benjamin Lacombe à Paris, le Belem sauvé de la montagne Pelée, le saumon atlantique, Joseph Conrad, la première greffe de cœur et La Bruyère.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-03.mp3" length="3043466" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-03</guid>
+   <pubDate>Thu, 03 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>380</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mercredi 2 décembre : le mystère de la Mary Celeste</title>
    <description>Macron et la présidentielle, Kim Jong-un à Pékin, des forêts restaurées, la pointe du Raz labellisée, la Mary Celeste, la dorade rose, Maria Callas, trois films et le sacre de Napoléon.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-04</guid>
    <pubDate>Wed, 04 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>437</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mardi 3 novembre : midterms et phare de la Jument</title>
-   <description>Mobilisation en France, élections de mi-mandat aux États-Unis, Oxford Street piétonne, la sonde Hera, la Route du Rhum, le phare de la Jument, la lotte, Matisse, Laïka et Nietzsche.</description>
-   <itunes:summary>Mobilisation en France, élections de mi-mandat aux États-Unis, Oxford Street piétonne, la sonde Hera, la Route du Rhum, le phare de la Jument, la lotte, Matisse, Laïka et Nietzsche.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-03.mp3" length="3124759" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-03</guid>
-   <pubDate>Tue, 03 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>391</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

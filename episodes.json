@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "Jeudi 3 décembre : le Belem et le saumon",
+  "summary": "Le jour de naissance de Pépé, le budget au Sénat, Israël, un gène du lichen contre la sécheresse, Benjamin Lacombe à Paris, le Belem sauvé de la montagne Pelée, le saumon atlantique, Joseph Conrad, la première greffe de cœur et La Bruyère.",
+  "bytes": 3043466,
+  "duration": 380
+ },
+ {
   "date": "2026-12-02",
   "title": "Mercredi 2 décembre : le mystère de la Mary Celeste",
   "summary": "Macron et la présidentielle, Kim Jong-un à Pékin, des forêts restaurées, la pointe du Raz labellisée, la Mary Celeste, la dorade rose, Maria Callas, trois films et le sacre de Napoléon.",
@@ -201,12 +208,5 @@
   "summary": "Budget et grève en France, premiers résultats des midterms, Karl Bushby rentre à pied après 28 ans, la Route du Rhum, Moitessier, la sardine, Mendelssohn, trois films, Toutankhamon et Marc Aurèle.",
   "bytes": 3492563,
   "duration": 437
- },
- {
-  "date": "2026-11-03",
-  "title": "Mardi 3 novembre : midterms et phare de la Jument",
-  "summary": "Mobilisation en France, élections de mi-mandat aux États-Unis, Oxford Street piétonne, la sonde Hera, la Route du Rhum, le phare de la Jument, la lotte, Matisse, Laïka et Nietzsche.",
-  "bytes": 3124759,
-  "duration": 391
  }
 ]
