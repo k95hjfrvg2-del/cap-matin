@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Thu, 03 Dec 2026 04:04:35 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 03:54:06 +0000</lastBuildDate>
+  <item>
+   <title>Vendredi 4 décembre : Tabarly, Kandinsky et l'espadon</title>
+   <description>Échec de la loi logement, tensions à Beyrouth, vélo record à Londres, Tabarly en 1964, l'espadon, Kandinsky et Wilson à Brest.</description>
+   <itunes:summary>Échec de la loi logement, tensions à Beyrouth, vélo record à Londres, Tabarly en 1964, l'espadon, Kandinsky et Wilson à Brest.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-04.mp3" length="3051826" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-04</guid>
+   <pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>381</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Jeudi 3 décembre : le Belem et le saumon</title>
    <description>Le jour de naissance de Pépé, le budget au Sénat, Israël, un gène du lichen contre la sécheresse, Benjamin Lacombe à Paris, le Belem sauvé de la montagne Pelée, le saumon atlantique, Joseph Conrad, la première greffe de cœur et La Bruyère.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-05</guid>
    <pubDate>Thu, 05 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>405</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mercredi 4 novembre : le marcheur de Hull rentre</title>
-   <description>Budget et grève en France, premiers résultats des midterms, Karl Bushby rentre à pied après 28 ans, la Route du Rhum, Moitessier, la sardine, Mendelssohn, trois films, Toutankhamon et Marc Aurèle.</description>
-   <itunes:summary>Budget et grève en France, premiers résultats des midterms, Karl Bushby rentre à pied après 28 ans, la Route du Rhum, Moitessier, la sardine, Mendelssohn, trois films, Toutankhamon et Marc Aurèle.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-04.mp3" length="3492563" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-04</guid>
-   <pubDate>Wed, 04 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>437</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

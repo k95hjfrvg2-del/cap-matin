@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-04",
+  "title": "Vendredi 4 décembre : Tabarly, Kandinsky et l'espadon",
+  "summary": "Échec de la loi logement, tensions à Beyrouth, vélo record à Londres, Tabarly en 1964, l'espadon, Kandinsky et Wilson à Brest.",
+  "bytes": 3051826,
+  "duration": 381
+ },
+ {
   "date": "2026-12-03",
   "title": "Jeudi 3 décembre : le Belem et le saumon",
   "summary": "Le jour de naissance de Pépé, le budget au Sénat, Israël, un gène du lichen contre la sécheresse, Benjamin Lacombe à Paris, le Belem sauvé de la montagne Pelée, le saumon atlantique, Joseph Conrad, la première greffe de cœur et La Bruyère.",
@@ -201,12 +208,5 @@
   "summary": "Grève contre la vie chère, budget rejeté à l'unanimité, les démocrates prennent le Congrès, les castors reviennent au Loch Ness, le chavirage d'Armel Le Cléac'h, les marins de l'île de Sein et le thon germon.",
   "bytes": 3236563,
   "duration": 405
- },
- {
-  "date": "2026-11-04",
-  "title": "Mercredi 4 novembre : le marcheur de Hull rentre",
-  "summary": "Budget et grève en France, premiers résultats des midterms, Karl Bushby rentre à pied après 28 ans, la Route du Rhum, Moitessier, la sardine, Mendelssohn, trois films, Toutankhamon et Marc Aurèle.",
-  "bytes": 3492563,
-  "duration": 437
  }
 ]
