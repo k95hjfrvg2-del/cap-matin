@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Fri, 04 Dec 2026 03:54:06 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 04:04:02 +0000</lastBuildDate>
+  <item>
+   <title>Samedi 5 décembre : Ar-Men, langouste et Mozart</title>
+   <description>Hommage aux Invalides, une nurserie de raies mantas aux Maldives, le phare d'Ar-Men, la langouste rouge, Mozart, la fin de la Prohibition et Montaigne.</description>
+   <itunes:summary>Hommage aux Invalides, une nurserie de raies mantas aux Maldives, le phare d'Ar-Men, la langouste rouge, Mozart, la fin de la Prohibition et Montaigne.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-05.mp3" length="3141687" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-05</guid>
+   <pubDate>Sat, 05 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>393</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vendredi 4 décembre : Tabarly, Kandinsky et l'espadon</title>
    <description>Échec de la loi logement, tensions à Beyrouth, vélo record à Londres, Tabarly en 1964, l'espadon, Kandinsky et Wilson à Brest.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-06</guid>
    <pubDate>Fri, 06 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>389</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Jeudi 5 novembre : grève, budget et castors</title>
-   <description>Grève contre la vie chère, budget rejeté à l'unanimité, les démocrates prennent le Congrès, les castors reviennent au Loch Ness, le chavirage d'Armel Le Cléac'h, les marins de l'île de Sein et le thon germon.</description>
-   <itunes:summary>Grève contre la vie chère, budget rejeté à l'unanimité, les démocrates prennent le Congrès, les castors reviennent au Loch Ness, le chavirage d'Armel Le Cléac'h, les marins de l'île de Sein et le thon germon.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-05.mp3" length="3236563" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-05</guid>
-   <pubDate>Thu, 05 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>405</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
