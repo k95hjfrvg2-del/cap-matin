@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-06",
+  "title": "Dimanche 6 décembre : bonne fête Nicolas",
+  "summary": "Saint-Nicolas, annonces attendues pour les jeunes, un passage géant pour la faune, l'explosion d'Halifax, la rascasse rouge, Dave Brubeck, l'indépendance finlandaise et Voltaire.",
+  "bytes": 3348994,
+  "duration": 419
+ },
+ {
   "date": "2026-12-05",
   "title": "Samedi 5 décembre : Ar-Men, langouste et Mozart",
   "summary": "Hommage aux Invalides, une nurserie de raies mantas aux Maldives, le phare d'Ar-Men, la langouste rouge, Mozart, la fin de la Prohibition et Montaigne.",
@@ -201,12 +208,5 @@
   "summary": "Mobilisation contre la vie chère à Paris, Trump et l'Iran, papillons anglais, Mimi Cracra à la BnF, Tom Laperche attendu en Guadeloupe, la Sémillante, le merlu, l'ouverture du MoMA, Marie Curie et Descartes.",
   "bytes": 3197066,
   "duration": 400
- },
- {
-  "date": "2026-11-06",
-  "title": "Vendredi 6 novembre : Gabby Williams, Adolphe Sax",
-  "summary": "Bilan de la grève et conférence sociale, crise au Paraguay, Gabby Williams championne WNBA, Alain Gerbault, la sole, Adolphe Sax, Lincoln et Spinoza.",
-  "bytes": 3110967,
-  "duration": 389
  }
 ]
