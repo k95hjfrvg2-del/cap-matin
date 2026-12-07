@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sun, 06 Dec 2026 03:59:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 04:01:43 +0000</lastBuildDate>
+  <item>
+   <title>Lundi 7 décembre : les vitraux de Notre-Dame</title>
+   <description>Les mesures pour les jeunes, Léon Marchand en or, le Téléthon, les vitraux de Notre-Dame, le naufrage des Droits de l'Homme, le poisson-lune, le Bernin, la Bille bleue et Schopenhauer.</description>
+   <itunes:summary>Les mesures pour les jeunes, Léon Marchand en or, le Téléthon, les vitraux de Notre-Dame, le naufrage des Droits de l'Homme, le poisson-lune, le Bernin, la Bille bleue et Schopenhauer.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-07.mp3" length="3347532" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-07</guid>
+   <pubDate>Mon, 07 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>418</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Dimanche 6 décembre : bonne fête Nicolas</title>
    <description>Saint-Nicolas, annonces attendues pour les jeunes, un passage géant pour la faune, l'explosion d'Halifax, la rascasse rouge, Dave Brubeck, l'indépendance finlandaise et Voltaire.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-08</guid>
    <pubDate>Sun, 08 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>406</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Samedi 7 novembre : Laperche vers le record</title>
-   <description>Mobilisation contre la vie chère à Paris, Trump et l'Iran, papillons anglais, Mimi Cracra à la BnF, Tom Laperche attendu en Guadeloupe, la Sémillante, le merlu, l'ouverture du MoMA, Marie Curie et Descartes.</description>
-   <itunes:summary>Mobilisation contre la vie chère à Paris, Trump et l'Iran, papillons anglais, Mimi Cracra à la BnF, Tom Laperche attendu en Guadeloupe, la Sémillante, le merlu, l'ouverture du MoMA, Marie Curie et Descartes.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-07.mp3" length="3197066" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-07</guid>
-   <pubDate>Sat, 07 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>400</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
