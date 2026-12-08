@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "Mardi 8 décembre : les bougies de Lyon",
+  "summary": "Les annonces pour les étudiants, le procès Bolloré, la reprise des recherches du MH370, Goyen en Lumières, Anita Conti, l'anguille, Camille Claudel, la fête des Lumières et Nietzsche.",
+  "bytes": 3452439,
+  "duration": 432
+ },
+ {
   "date": "2026-12-07",
   "title": "Lundi 7 décembre : les vitraux de Notre-Dame",
   "summary": "Les mesures pour les jeunes, Léon Marchand en or, le Téléthon, les vitraux de Notre-Dame, le naufrage des Droits de l'Homme, le poisson-lune, le Bernin, la Bille bleue et Schopenhauer.",
@@ -201,12 +208,5 @@
   "summary": "Conférence sociale à Matignon, ouverture de la COP31, un premier porc-épic en France, le podium du Rhum, la dorade grise, Apollinaire et la chute du mur de Berlin.",
   "bytes": 3172198,
   "duration": 396
- },
- {
-  "date": "2026-11-08",
-  "title": "Dimanche 8 novembre : le record de Laperche",
-  "summary": "Tom Laperche pulvérise le record de la Route du Rhum, la conférence sociale de lundi, le rouget barbet, Bram Stoker, les rayons X de Röntgen et Aristote.",
-  "bytes": 3252237,
-  "duration": 406
  }
 ]

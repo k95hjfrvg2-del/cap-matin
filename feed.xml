@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Mon, 07 Dec 2026 04:01:43 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 04:12:17 +0000</lastBuildDate>
+  <item>
+   <title>Mardi 8 décembre : les bougies de Lyon</title>
+   <description>Les annonces pour les étudiants, le procès Bolloré, la reprise des recherches du MH370, Goyen en Lumières, Anita Conti, l'anguille, Camille Claudel, la fête des Lumières et Nietzsche.</description>
+   <itunes:summary>Les annonces pour les étudiants, le procès Bolloré, la reprise des recherches du MH370, Goyen en Lumières, Anita Conti, l'anguille, Camille Claudel, la fête des Lumières et Nietzsche.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-08.mp3" length="3452439" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-08</guid>
+   <pubDate>Tue, 08 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>432</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Lundi 7 décembre : les vitraux de Notre-Dame</title>
    <description>Les mesures pour les jeunes, Léon Marchand en or, le Téléthon, les vitraux de Notre-Dame, le naufrage des Droits de l'Homme, le poisson-lune, le Bernin, la Bille bleue et Schopenhauer.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-09</guid>
    <pubDate>Mon, 09 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>396</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Dimanche 8 novembre : le record de Laperche</title>
-   <description>Tom Laperche pulvérise le record de la Route du Rhum, la conférence sociale de lundi, le rouget barbet, Bram Stoker, les rayons X de Röntgen et Aristote.</description>
-   <itunes:summary>Tom Laperche pulvérise le record de la Route du Rhum, la conférence sociale de lundi, le rouget barbet, Bram Stoker, les rayons X de Röntgen et Aristote.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-08.mp3" length="3252237" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-08</guid>
-   <pubDate>Sun, 08 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>406</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
