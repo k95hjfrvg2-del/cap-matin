@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "Mercredi 9 décembre : le calmar de l'Alecton",
+  "summary": "Budget sous 49.3, triplés ours polaires, le calmar géant de l'Alecton, le poulpe, Kirk Douglas, les films du mercredi et la loi de 1905.",
+  "bytes": 3479816,
+  "duration": 435
+ },
+ {
   "date": "2026-12-08",
   "title": "Mardi 8 décembre : les bougies de Lyon",
   "summary": "Les annonces pour les étudiants, le procès Bolloré, la reprise des recherches du MH370, Goyen en Lumières, Anita Conti, l'anguille, Camille Claudel, la fête des Lumières et Nietzsche.",
@@ -201,12 +208,5 @@
   "summary": "Hausse du Smic au 1er décembre, grève dans l'éducation, la légende du phare de Tévennec, le chinchard, Rimbaud et Stanley retrouvant Livingstone.",
   "bytes": 3277732,
   "duration": 410
- },
- {
-  "date": "2026-11-09",
-  "title": "Lundi 9 novembre : Smic, COP31 et porc-épic",
-  "summary": "Conférence sociale à Matignon, ouverture de la COP31, un premier porc-épic en France, le podium du Rhum, la dorade grise, Apollinaire et la chute du mur de Berlin.",
-  "bytes": 3172198,
-  "duration": 396
  }
 ]
