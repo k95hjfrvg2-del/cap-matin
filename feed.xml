@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Wed, 09 Dec 2026 04:21:24 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 03:54:52 +0000</lastBuildDate>
+  <item>
+   <title>Jeudi 10 décembre : la fiancée de l'Atlantique</title>
+   <description>Budget dans l'impasse, vote décisif en Israël, Téléthon record, Florence Arthaud, le tourteau, Emily Dickinson et la Déclaration universelle des droits de l'homme.</description>
+   <itunes:summary>Budget dans l'impasse, vote décisif en Israël, Téléthon record, Florence Arthaud, le tourteau, Emily Dickinson et la Déclaration universelle des droits de l'homme.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-10.mp3" length="3146702" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-10</guid>
+   <pubDate>Thu, 10 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>393</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mercredi 9 décembre : le calmar de l'Alecton</title>
    <description>Budget sous 49.3, triplés ours polaires, le calmar géant de l'Alecton, le poulpe, Kirk Douglas, les films du mercredi et la loi de 1905.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-11</guid>
    <pubDate>Wed, 11 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>438</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mardi 10 novembre : Smic, grève et phare maudit</title>
-   <description>Hausse du Smic au 1er décembre, grève dans l'éducation, la légende du phare de Tévennec, le chinchard, Rimbaud et Stanley retrouvant Livingstone.</description>
-   <itunes:summary>Hausse du Smic au 1er décembre, grève dans l'éducation, la légende du phare de Tévennec, le chinchard, Rimbaud et Stanley retrouvant Livingstone.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-10.mp3" length="3277732" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-10</guid>
-   <pubDate>Tue, 10 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>410</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "Jeudi 10 décembre : la fiancée de l'Atlantique",
+  "summary": "Budget dans l'impasse, vote décisif en Israël, Téléthon record, Florence Arthaud, le tourteau, Emily Dickinson et la Déclaration universelle des droits de l'homme.",
+  "bytes": 3146702,
+  "duration": 393
+ },
+ {
   "date": "2026-12-09",
   "title": "Mercredi 9 décembre : le calmar de l'Alecton",
   "summary": "Budget sous 49.3, triplés ours polaires, le calmar géant de l'Alecton, le poulpe, Kirk Douglas, les films du mercredi et la loi de 1905.",
@@ -201,12 +208,5 @@
   "summary": "Un 11-Novembre de mémoire, les pourparlers d'Abu Dhabi, des orchidées sauvées en Inde, un baleineau au Québec, le sauvetage de Kevin Escoffier par Jean Le Cam, la raie bouclée et les sorties cinéma.",
   "bytes": 3504266,
   "duration": 438
- },
- {
-  "date": "2026-11-10",
-  "title": "Mardi 10 novembre : Smic, grève et phare maudit",
-  "summary": "Hausse du Smic au 1er décembre, grève dans l'éducation, la légende du phare de Tévennec, le chinchard, Rimbaud et Stanley retrouvant Livingstone.",
-  "bytes": 3277732,
-  "duration": 410
  }
 ]
