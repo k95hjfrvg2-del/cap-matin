@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Thu, 10 Dec 2026 03:54:52 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 03:57:00 +0000</lastBuildDate>
+  <item>
+   <title>Vendredi 11 décembre : la fin d'une ère</title>
+   <description>Censure à l'Assemblée, Eisenkot investi en Israël, un Caillebotte à Orsay, la mutinerie du Bounty, le mérou brun, Berlioz et Épicure.</description>
+   <itunes:summary>Censure à l'Assemblée, Eisenkot investi en Israël, un Caillebotte à Orsay, la mutinerie du Bounty, le mérou brun, Berlioz et Épicure.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-11.mp3" length="3353592" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-11</guid>
+   <pubDate>Fri, 11 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>419</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Jeudi 10 décembre : la fiancée de l'Atlantique</title>
    <description>Budget dans l'impasse, vote décisif en Israël, Téléthon record, Florence Arthaud, le tourteau, Emily Dickinson et la Déclaration universelle des droits de l'homme.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-12</guid>
    <pubDate>Thu, 12 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>385</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mercredi 11 novembre : mémoire, baleines et orchidées</title>
-   <description>Un 11-Novembre de mémoire, les pourparlers d'Abu Dhabi, des orchidées sauvées en Inde, un baleineau au Québec, le sauvetage de Kevin Escoffier par Jean Le Cam, la raie bouclée et les sorties cinéma.</description>
-   <itunes:summary>Un 11-Novembre de mémoire, les pourparlers d'Abu Dhabi, des orchidées sauvées en Inde, un baleineau au Québec, le sauvetage de Kevin Escoffier par Jean Le Cam, la raie bouclée et les sorties cinéma.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-11.mp3" length="3504266" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-11</guid>
-   <pubDate>Wed, 11 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>438</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
