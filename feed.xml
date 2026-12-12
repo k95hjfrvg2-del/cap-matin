@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Fri, 11 Dec 2026 03:57:00 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 04:01:19 +0000</lastBuildDate>
+  <item>
+   <title>Samedi 12 décembre : le Titanic et le veau de mer</title>
+   <description>Les motions de censure rejetées, une trêve espérée en Ukraine, Navi Pillay nobélisée, la Saint-Corentin à Quimper, le requin-taupe, Flaubert, Marconi et Camus.</description>
+   <itunes:summary>Les motions de censure rejetées, une trêve espérée en Ukraine, Navi Pillay nobélisée, la Saint-Corentin à Quimper, le requin-taupe, Flaubert, Marconi et Camus.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-12.mp3" length="3259551" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-12</guid>
+   <pubDate>Sat, 12 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>407</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vendredi 11 décembre : la fin d'une ère</title>
    <description>Censure à l'Assemblée, Eisenkot investi en Israël, un Caillebotte à Orsay, la mutinerie du Bounty, le mérou brun, Berlioz et Épicure.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-13</guid>
    <pubDate>Fri, 13 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>387</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Jeudi 12 novembre : Rodin, Voyager et le cabillaud</title>
-   <description>Cyberattaque iranienne contre les frigos des supermarchés, fin des pourparlers d'Abu Dhabi, des gravures de l'âge glaciaire en Catalogne, Joshua Slocum, le cabillaud, Rodin, Voyager à Saturne et Héraclite.</description>
-   <itunes:summary>Cyberattaque iranienne contre les frigos des supermarchés, fin des pourparlers d'Abu Dhabi, des gravures de l'âge glaciaire en Catalogne, Joshua Slocum, le cabillaud, Rodin, Voyager à Saturne et Héraclite.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-12.mp3" length="3079202" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-12</guid>
-   <pubDate>Thu, 12 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>385</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "Samedi 12 décembre : le Titanic et le veau de mer",
+  "summary": "Les motions de censure rejetées, une trêve espérée en Ukraine, Navi Pillay nobélisée, la Saint-Corentin à Quimper, le requin-taupe, Flaubert, Marconi et Camus.",
+  "bytes": 3259551,
+  "duration": 407
+ },
+ {
   "date": "2026-12-11",
   "title": "Vendredi 11 décembre : la fin d'une ère",
   "summary": "Censure à l'Assemblée, Eisenkot investi en Israël, un Caillebotte à Orsay, la mutinerie du Bounty, le mérou brun, Berlioz et Épicure.",
@@ -201,12 +208,5 @@
   "summary": "Lycées, COP31 et solaire sur les toits, Fragonard à la Monnaie de Paris, la ville d'Ys, le merlan, Stevenson, l'hélicoptère de Paul Cornu et saint Augustin.",
   "bytes": 3098428,
   "duration": 387
- },
- {
-  "date": "2026-11-12",
-  "title": "Jeudi 12 novembre : Rodin, Voyager et le cabillaud",
-  "summary": "Cyberattaque iranienne contre les frigos des supermarchés, fin des pourparlers d'Abu Dhabi, des gravures de l'âge glaciaire en Catalogne, Joshua Slocum, le cabillaud, Rodin, Voyager à Saturne et Héraclite.",
-  "bytes": 3079202,
-  "duration": 385
  }
 ]
