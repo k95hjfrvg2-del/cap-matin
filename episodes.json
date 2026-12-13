@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-13",
+  "title": "Dimanche 13 décembre : Drake, Gershwin et Henri IV",
+  "summary": "Marche contre CNews, grève de Noël levée chez Air France, l'Allemagne face à l'AfD, la fin du devoir conjugal, le permis moto pour les Iraniennes, Locronan illuminé, Francis Drake, l'aiguillat commun, Gershwin et la naissance d'Henri IV.",
+  "bytes": 3255372,
+  "duration": 407
+ },
+ {
   "date": "2026-12-12",
   "title": "Samedi 12 décembre : le Titanic et le veau de mer",
   "summary": "Les motions de censure rejetées, une trêve espérée en Ukraine, Navi Pillay nobélisée, la Saint-Corentin à Quimper, le requin-taupe, Flaubert, Marconi et Camus.",
@@ -201,12 +208,5 @@
   "summary": "Mobilisation contre la vie chère, l'Europe vers la table des négociations sur l'Ukraine, recul des maladies tropicales, le radeau Kon-Tiki, le lieu noir, Monet, Nellie Bly et Hegel.",
   "bytes": 3302183,
   "duration": 413
- },
- {
-  "date": "2026-11-13",
-  "title": "Vendredi 13 novembre : la légende d'Ys",
-  "summary": "Lycées, COP31 et solaire sur les toits, Fragonard à la Monnaie de Paris, la ville d'Ys, le merlan, Stevenson, l'hélicoptère de Paul Cornu et saint Augustin.",
-  "bytes": 3098428,
-  "duration": 387
  }
 ]

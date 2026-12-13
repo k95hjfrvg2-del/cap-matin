@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sat, 12 Dec 2026 04:01:19 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 03:51:01 +0000</lastBuildDate>
+  <item>
+   <title>Dimanche 13 décembre : Drake, Gershwin et Henri IV</title>
+   <description>Marche contre CNews, grève de Noël levée chez Air France, l'Allemagne face à l'AfD, la fin du devoir conjugal, le permis moto pour les Iraniennes, Locronan illuminé, Francis Drake, l'aiguillat commun, Gershwin et la naissance d'Henri IV.</description>
+   <itunes:summary>Marche contre CNews, grève de Noël levée chez Air France, l'Allemagne face à l'AfD, la fin du devoir conjugal, le permis moto pour les Iraniennes, Locronan illuminé, Francis Drake, l'aiguillat commun, Gershwin et la naissance d'Henri IV.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-13.mp3" length="3255372" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-13</guid>
+   <pubDate>Sun, 13 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>407</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Samedi 12 décembre : le Titanic et le veau de mer</title>
    <description>Les motions de censure rejetées, une trêve espérée en Ukraine, Navi Pillay nobélisée, la Saint-Corentin à Quimper, le requin-taupe, Flaubert, Marconi et Camus.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-14</guid>
    <pubDate>Sat, 14 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>413</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Vendredi 13 novembre : la légende d'Ys</title>
-   <description>Lycées, COP31 et solaire sur les toits, Fragonard à la Monnaie de Paris, la ville d'Ys, le merlan, Stevenson, l'hélicoptère de Paul Cornu et saint Augustin.</description>
-   <itunes:summary>Lycées, COP31 et solaire sur les toits, Fragonard à la Monnaie de Paris, la ville d'Ys, le merlan, Stevenson, l'hélicoptère de Paul Cornu et saint Augustin.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-13.mp3" length="3098428" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-13</guid>
-   <pubDate>Fri, 13 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>387</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
