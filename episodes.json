@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "Lundi 14 décembre : Amundsen, l'Erika et Éluard",
+  "summary": "Miss France, retour de Puigdemont, le rorqual boréal sauvé, l'Erika au large de Penmarc'h, la bonite, Paul Éluard, Amundsen au pôle Sud et Aristote.",
+  "bytes": 3296541,
+  "duration": 412
+ },
+ {
   "date": "2026-12-13",
   "title": "Dimanche 13 décembre : Drake, Gershwin et Henri IV",
   "summary": "Marche contre CNews, grève de Noël levée chez Air France, l'Allemagne face à l'AfD, la fin du devoir conjugal, le permis moto pour les Iraniennes, Locronan illuminé, Francis Drake, l'aiguillat commun, Gershwin et la naissance d'Henri IV.",
@@ -201,12 +208,5 @@
   "summary": "Bilan de l'acte V, tempête en Toscane, le SS United States devenu récif, Letizia Bonaparte à Rueil, l'odyssée du James Caird, la plie, William Herschel, la SDN et Thoreau.",
   "bytes": 3411061,
   "duration": 426
- },
- {
-  "date": "2026-11-14",
-  "title": "Samedi 14 novembre : Kon-Tiki, Monet et Nellie Bly",
-  "summary": "Mobilisation contre la vie chère, l'Europe vers la table des négociations sur l'Ukraine, recul des maladies tropicales, le radeau Kon-Tiki, le lieu noir, Monet, Nellie Bly et Hegel.",
-  "bytes": 3302183,
-  "duration": 413
  }
 ]
