@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Mon, 14 Dec 2026 04:06:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 04:13:02 +0000</lastBuildDate>
+  <item>
+   <title>Mardi 15 décembre : le poisson revenu du passé</title>
+   <description>Adieu au chef Raoni, le télescope Roman, la coquille Saint-Jacques, le cœlacanthe, Gustave Eiffel et le retour des cendres de Napoléon.</description>
+   <itunes:summary>Adieu au chef Raoni, le télescope Roman, la coquille Saint-Jacques, le cœlacanthe, Gustave Eiffel et le retour des cendres de Napoléon.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-15.mp3" length="3380550" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-15</guid>
+   <pubDate>Tue, 15 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>423</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Lundi 14 décembre : Amundsen, l'Erika et Éluard</title>
    <description>Miss France, retour de Puigdemont, le rorqual boréal sauvé, l'Erika au large de Penmarc'h, la bonite, Paul Éluard, Amundsen au pôle Sud et Aristote.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-16</guid>
    <pubDate>Mon, 16 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>411</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Dimanche 15 novembre : Shackleton, Herschel et la plie</title>
-   <description>Bilan de l'acte V, tempête en Toscane, le SS United States devenu récif, Letizia Bonaparte à Rueil, l'odyssée du James Caird, la plie, William Herschel, la SDN et Thoreau.</description>
-   <itunes:summary>Bilan de l'acte V, tempête en Toscane, le SS United States devenu récif, Letizia Bonaparte à Rueil, l'odyssée du James Caird, la plie, William Herschel, la SDN et Thoreau.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-15.mp3" length="3411061" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-15</guid>
-   <pubDate>Sun, 15 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>426</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
