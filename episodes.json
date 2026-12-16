@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "Mercredi 16 décembre : oiseaux, homard et Jane Austen",
+  "summary": "Hommage à Ginette Kolinka, fin du ticket de métro, des oiseaux sur les futurs euros, Jacques Cartier, le homard bleu, Jane Austen, la Boston Tea Party et Cicéron.",
+  "bytes": 3459336,
+  "duration": 432
+ },
+ {
   "date": "2026-12-15",
   "title": "Mardi 15 décembre : le poisson revenu du passé",
   "summary": "Adieu au chef Raoni, le télescope Roman, la coquille Saint-Jacques, le cœlacanthe, Gustave Eiffel et le retour des cendres de Napoléon.",
@@ -201,12 +208,5 @@
   "summary": "Joyeux anniversaire Lucas, grève dans la fonction publique, un bébé baleine franche, Ellen MacArthur, la petite roussette, Scorsese, le canal de Suez et Rousseau.",
   "bytes": 3349203,
   "duration": 419
- },
- {
-  "date": "2026-11-16",
-  "title": "Lundi 16 novembre : Grace Darling et le grondin",
-  "summary": "Macron au Cambodge, baisse des émissions de CO2, le port d'Audierne en pause, Grace Darling, le grondin perlon, Saramago, le message d'Arecibo et Socrate.",
-  "bytes": 3290689,
-  "duration": 411
  }
 ]
