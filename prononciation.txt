@@ -951,7 +951,6 @@ Javier Calvo => Rhavièr Calvo
 Federico García Lorca => Fédérico Garcia Lorca
 Rabah Ameur-Zaïmeche => Rabah Ameur-Zaïmèche
 Boston Tea Party => Bosteune Ti Parti
-Boston => Bosteune
 Griffin => Griffine
 Gaspé => Gaspé
 Varron => Varron
