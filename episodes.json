@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-17",
+  "title": "Jeudi 17 décembre : Johnnies, lompe et frères Wright",
+  "summary": "Budget et procès Bolloré, grand échange de prisonniers, nurserie de raies manta, Noël à Audierne, les Johnnies de Roscoff, la lompe, les Simpsons, le premier vol des frères Wright et Emerson.",
+  "bytes": 3396642,
+  "duration": 425
+ },
+ {
   "date": "2026-12-16",
   "title": "Mercredi 16 décembre : oiseaux, homard et Jane Austen",
   "summary": "Hommage à Ginette Kolinka, fin du ticket de métro, des oiseaux sur les futurs euros, Jacques Cartier, le homard bleu, Jane Austen, la Boston Tea Party et Cicéron.",
@@ -201,12 +208,5 @@
   "summary": "Bilan de la grève, le pont de Kertch, une opération avant la naissance, Alexia Barrier sur la Route du Rhum, le phare de la Vieille, la dorade royale, Proust, trois films et Bergson.",
   "bytes": 3219218,
   "duration": 402
- },
- {
-  "date": "2026-11-17",
-  "title": "Mardi 17 novembre : vent, baleine et Suez",
-  "summary": "Joyeux anniversaire Lucas, grève dans la fonction publique, un bébé baleine franche, Ellen MacArthur, la petite roussette, Scorsese, le canal de Suez et Rousseau.",
-  "bytes": 3349203,
-  "duration": 419
  }
 ]
