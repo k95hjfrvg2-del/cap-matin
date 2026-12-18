@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Thu, 17 Dec 2026 03:58:15 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 04:00:58 +0000</lastBuildDate>
+  <item>
+   <title>Vendredi 18 décembre : loutres, Bombard et Casse-Noisette</title>
+   <description>Réseaux sociaux et ados, l'Ukraine se rapproche de l'Europe, le retour des loutres galloises, la traversée d'Alain Bombard, le baliste, Casse-Noisette, l'abolition de l'esclavage aux États-Unis et Kant.</description>
+   <itunes:summary>Réseaux sociaux et ados, l'Ukraine se rapproche de l'Europe, le retour des loutres galloises, la traversée d'Alain Bombard, le baliste, Casse-Noisette, l'abolition de l'esclavage aux États-Unis et Kant.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-18.mp3" length="3280449" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-18</guid>
+   <pubDate>Fri, 18 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>410</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Jeudi 17 décembre : Johnnies, lompe et frères Wright</title>
    <description>Budget et procès Bolloré, grand échange de prisonniers, nurserie de raies manta, Noël à Audierne, les Johnnies de Roscoff, la lompe, les Simpsons, le premier vol des frères Wright et Emerson.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-19</guid>
    <pubDate>Thu, 19 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>391</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mercredi 18 novembre : Proust, phare et dorade</title>
-   <description>Bilan de la grève, le pont de Kertch, une opération avant la naissance, Alexia Barrier sur la Route du Rhum, le phare de la Vieille, la dorade royale, Proust, trois films et Bergson.</description>
-   <itunes:summary>Bilan de la grève, le pont de Kertch, une opération avant la naissance, Alexia Barrier sur la Route du Rhum, le phare de la Vieille, la dorade royale, Proust, trois films et Bergson.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-18.mp3" length="3219218" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-18</guid>
-   <pubDate>Wed, 18 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>402</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
