@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "Samedi 19 décembre : Diane, Piaf et Knox-Johnston",
+  "summary": "Tempête Diane sur l'Ouest, budget 2027 adopté, une musaraigne minuscule, le premier tour du monde sans escale et la naissance d'Édith Piaf.",
+  "bytes": 3423600,
+  "duration": 428
+ },
+ {
   "date": "2026-12-18",
   "title": "Vendredi 18 décembre : loutres, Bombard et Casse-Noisette",
   "summary": "Réseaux sociaux et ados, l'Ukraine se rapproche de l'Europe, le retour des loutres galloises, la traversée d'Alain Bombard, le baliste, Casse-Noisette, l'abolition de l'esclavage aux États-Unis et Kant.",
@@ -201,12 +208,5 @@
   "summary": "Grève des jeunes, sommet de Shenzhen sans percée, la santé des filles qui progresse, Fragonard à la Monnaie de Paris, le port d'Audierne, l'Essex et Moby Dick, le tacaud, Tolstoï, Nuremberg et Diderot.",
   "bytes": 3235101,
   "duration": 404
- },
- {
-  "date": "2026-11-19",
-  "title": "Jeudi 19 novembre : sommet à Shenzhen, comté champion",
-  "summary": "Sommet Trump–Xi–Poutine, le comté meilleur fromage du monde, Alain Colas et Manureva, le hareng, Schubert, Apollo 12 et La Rochefoucauld.",
-  "bytes": 3125386,
-  "duration": 391
  }
 ]
