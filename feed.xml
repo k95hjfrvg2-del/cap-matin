@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sun, 20 Dec 2026 04:00:12 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 04:06:56 +0000</lastBuildDate>
+  <item>
+   <title>Lundi 21 décembre : les Bleues en or</title>
+   <description>Solstice d'hiver, les handballeuses championnes d'Europe, les 128 marins de Sein en 1940, le flétan et le premier mot croisé.</description>
+   <itunes:summary>Solstice d'hiver, les handballeuses championnes d'Europe, les 128 marins de Sein en 1940, le flétan et le premier mot croisé.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-21.mp3" length="3255999" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-21</guid>
+   <pubDate>Mon, 21 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>407</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Dimanche 20 décembre : crocodiles, phare hanté et Louisiane</title>
    <description>Diane souffle encore, des crocodiles de l'Orénoque relâchés en Colombie, le phare de Tévennec, l'araignée de mer, La vie est belle de Capra et la Louisiane devenue américaine.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-22</guid>
    <pubDate>Sun, 22 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>396</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Samedi 21 novembre : Kerguelen, Magritte et montgolfière</title>
-   <description>Acte six des Gilets jaunes, ponts visés en Ukraine, un bébé baleine, l'explorateur Kerguelen, la grande vive, Magritte et le premier vol en montgolfière.</description>
-   <itunes:summary>Acte six des Gilets jaunes, ponts visés en Ukraine, un bébé baleine, l'explorateur Kerguelen, la grande vive, Magritte et le premier vol en montgolfière.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-21.mp3" length="3159868" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-21</guid>
-   <pubDate>Sat, 21 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>395</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

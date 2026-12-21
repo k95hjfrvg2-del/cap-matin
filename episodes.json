@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "Lundi 21 décembre : les Bleues en or",
+  "summary": "Solstice d'hiver, les handballeuses championnes d'Europe, les 128 marins de Sein en 1940, le flétan et le premier mot croisé.",
+  "bytes": 3255999,
+  "duration": 407
+ },
+ {
   "date": "2026-12-20",
   "title": "Dimanche 20 décembre : crocodiles, phare hanté et Louisiane",
   "summary": "Diane souffle encore, des crocodiles de l'Orénoque relâchés en Colombie, le phare de Tévennec, l'araignée de mer, La vie est belle de Capra et la Louisiane devenue américaine.",
@@ -201,12 +208,5 @@
   "summary": "Mobilisation contre la vie chère, Ruffin renonce, COP31 prolongée, retraite des chevaux de Central Park, Surcouf, l'anchois, l'Album blanc des Beatles et Kennedy.",
   "bytes": 3165928,
   "duration": 396
- },
- {
-  "date": "2026-11-21",
-  "title": "Samedi 21 novembre : Kerguelen, Magritte et montgolfière",
-  "summary": "Acte six des Gilets jaunes, ponts visés en Ukraine, un bébé baleine, l'explorateur Kerguelen, la grande vive, Magritte et le premier vol en montgolfière.",
-  "bytes": 3159868,
-  "duration": 395
  }
 ]
