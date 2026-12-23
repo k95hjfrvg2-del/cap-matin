@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Tue, 22 Dec 2026 04:29:17 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 04:21:11 +0000</lastBuildDate>
+  <item>
+   <title>Mercredi 23 décembre : le trésor de Ramsès</title>
+   <description>Un bébé né au-dessus de l'Atlantique, l'ONU dirigée par intérim, la Cordelière, l'ange de mer, une tombe de la famille de Ramsès II, les films de la semaine et Rousseau.</description>
+   <itunes:summary>Un bébé né au-dessus de l'Atlantique, l'ONU dirigée par intérim, la Cordelière, l'ange de mer, une tombe de la famille de Ramsès II, les films de la semaine et Rousseau.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-23.mp3" length="3469367" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-23</guid>
+   <pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>434</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mardi 22 décembre : Beethoven, l'Endurance et l'esturgeon</title>
    <description>Macron au Liban, soldes prolongés, un coyote sur un pont pour animaux, l'épave de l'Endurance, l'esturgeon européen et le concert glacial de Beethoven.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-24</guid>
    <pubDate>Tue, 24 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>413</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Lundi 23 novembre : le meilleur fromage du monde</title>
-   <description>Fin de la COP31 sans accord, cyberattaque au CHU de Guadeloupe, un comté sacré meilleur fromage du monde, la Méduse, l'orphie aux arêtes vertes, Doctor Who et la libération de Strasbourg.</description>
-   <itunes:summary>Fin de la COP31 sans accord, cyberattaque au CHU de Guadeloupe, un comté sacré meilleur fromage du monde, la Méduse, l'orphie aux arêtes vertes, Doctor Who et la libération de Strasbourg.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-23.mp3" length="3328097" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-23</guid>
-   <pubDate>Mon, 23 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>416</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
