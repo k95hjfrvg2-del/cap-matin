@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Wed, 23 Dec 2026 04:21:11 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 04:32:16 +0000</lastBuildDate>
+  <item>
+   <title>Jeudi 24 décembre : Douce nuit et langoustines</title>
+   <description>Veille de Noël : dates de la présidentielle, un milliard pour les banques alimentaires, l'Hermione, la langoustine, Douce nuit, la première Ariane et Héraclite.</description>
+   <itunes:summary>Veille de Noël : dates de la présidentielle, un milliard pour les banques alimentaires, l'Hermione, la langoustine, Douce nuit, la première Ariane et Héraclite.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-24.mp3" length="3153181" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-24</guid>
+   <pubDate>Thu, 24 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>394</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mercredi 23 décembre : le trésor de Ramsès</title>
    <description>Un bébé né au-dessus de l'Atlantique, l'ONU dirigée par intérim, la Cordelière, l'ange de mer, une tombe de la famille de Ramsès II, les films de la semaine et Rousseau.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-25</guid>
    <pubDate>Wed, 25 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>432</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mardi 24 novembre : jaguars, maigre et Darwin</title>
-   <description>Grandes marées à Audierne, nouvelles règles du crédit conso, accord Londres-Bruxelles, jaguars sociables, le phare d'Eckmühl, le maigre qui chante, Toulouse-Lautrec, Darwin et Wittgenstein.</description>
-   <itunes:summary>Grandes marées à Audierne, nouvelles règles du crédit conso, accord Londres-Bruxelles, jaguars sociables, le phare d'Eckmühl, le maigre qui chante, Toulouse-Lautrec, Darwin et Wittgenstein.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-24.mp3" length="3305945" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-24</guid>
-   <pubDate>Tue, 24 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>413</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "Jeudi 24 décembre : Douce nuit et langoustines",
+  "summary": "Veille de Noël : dates de la présidentielle, un milliard pour les banques alimentaires, l'Hermione, la langoustine, Douce nuit, la première Ariane et Héraclite.",
+  "bytes": 3153181,
+  "duration": 394
+ },
+ {
   "date": "2026-12-23",
   "title": "Mercredi 23 décembre : le trésor de Ramsès",
   "summary": "Un bébé né au-dessus de l'Atlantique, l'ONU dirigée par intérim, la Cordelière, l'ange de mer, une tombe de la famille de Ramsès II, les films de la semaine et Rousseau.",
@@ -201,12 +208,5 @@
   "summary": "Affaire Nahel, l'Érythrée vainc le trachome, la Blanche-Nef, le requin-pèlerin, Agatha Christie, Einstein, Épictète et les sorties cinéma du mercredi.",
   "bytes": 3453902,
   "duration": 432
- },
- {
-  "date": "2026-11-24",
-  "title": "Mardi 24 novembre : jaguars, maigre et Darwin",
-  "summary": "Grandes marées à Audierne, nouvelles règles du crédit conso, accord Londres-Bruxelles, jaguars sociables, le phare d'Eckmühl, le maigre qui chante, Toulouse-Lautrec, Darwin et Wittgenstein.",
-  "bytes": 3305945,
-  "duration": 413
  }
 ]
