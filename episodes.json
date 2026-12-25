@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-25",
+  "title": "Vendredi 25 décembre : un Noël plein de joie",
+  "summary": "Joyeux Noël et bon anniversaire à François : trêve en Ukraine, un médicament contre le cancer du pancréas, la conversion de Claudel à Notre-Dame, la fin de l'URSS et l'huître creuse.",
+  "bytes": 3329977,
+  "duration": 416
+ },
+ {
   "date": "2026-12-24",
   "title": "Jeudi 24 décembre : Douce nuit et langoustines",
   "summary": "Veille de Noël : dates de la présidentielle, un milliard pour les banques alimentaires, l'Hermione, la langoustine, Douce nuit, la première Ariane et Héraclite.",
@@ -201,12 +208,5 @@
   "summary": "Mobilisation dans les universités, tensions à Ormuz, des espèces sauvées de justesse, la Corée au musée Cernuschi, le port d'Audierne en pause, Cousteau et le scaphandre autonome, le mulet lippu, Casablanca et le satellite Astérix.",
   "bytes": 3061230,
   "duration": 383
- },
- {
-  "date": "2026-11-25",
-  "title": "Mercredi 25 novembre : la Blanche-Nef et le requin-pèlerin",
-  "summary": "Affaire Nahel, l'Érythrée vainc le trachome, la Blanche-Nef, le requin-pèlerin, Agatha Christie, Einstein, Épictète et les sorties cinéma du mercredi.",
-  "bytes": 3453902,
-  "duration": 432
  }
 ]
