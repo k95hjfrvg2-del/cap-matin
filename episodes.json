@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "Samedi 26 décembre : héros dans l'avalanche",
+  "summary": "Deux frères sauvent des skieurs en Savoie, Moitessier choisit la mer, l'encornet et la découverte du radium.",
+  "bytes": 3419003,
+  "duration": 427
+ },
+ {
   "date": "2026-12-25",
   "title": "Vendredi 25 décembre : un Noël plein de joie",
   "summary": "Joyeux Noël et bon anniversaire à François : trêve en Ukraine, un médicament contre le cancer du pancréas, la conversion de Claudel à Notre-Dame, la fin de l'URSS et l'huître creuse.",
@@ -201,12 +208,5 @@
   "summary": "Vague de froid en Île-de-France, impasse sur le budget de la Sécu, la BCE, une peau artificielle pour les grands brûlés, le mystère La Pérouse, le thon rouge, Jimi Hendrix et le testament de Nobel.",
   "bytes": 3072306,
   "duration": 384
- },
- {
-  "date": "2026-11-26",
-  "title": "Jeudi 26 novembre : Casablanca, Astérix et grandes marées",
-  "summary": "Mobilisation dans les universités, tensions à Ormuz, des espèces sauvées de justesse, la Corée au musée Cernuschi, le port d'Audierne en pause, Cousteau et le scaphandre autonome, le mulet lippu, Casablanca et le satellite Astérix.",
-  "bytes": 3061230,
-  "duration": 383
  }
 ]
