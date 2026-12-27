@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "Dimanche 27 décembre : adieu au BHV",
+  "summary": "Le budget au Conseil constitutionnel, un bébé requin-pyjama, la fermeture du BHV, un feu d'artifice à Audierne, Darwin sur le Beagle, Peter Pan et Pasteur.",
+  "bytes": 3296959,
+  "duration": 412
+ },
+ {
   "date": "2026-12-26",
   "title": "Samedi 26 décembre : héros dans l'avalanche",
   "summary": "Deux frères sauvent des skieurs en Savoie, Moitessier choisit la mer, l'encornet et la découverte du radium.",
@@ -201,12 +208,5 @@
   "summary": "Violences contre les élus, sommet européen sans accord, forêts qui renaissent, Magellan découvre le Pacifique, la barbue, Lully et le vote des femmes en Nouvelle-Zélande.",
   "bytes": 3064155,
   "duration": 383
- },
- {
-  "date": "2026-11-27",
-  "title": "Vendredi 27 novembre : grand froid et thon rouge",
-  "summary": "Vague de froid en Île-de-France, impasse sur le budget de la Sécu, la BCE, une peau artificielle pour les grands brûlés, le mystère La Pérouse, le thon rouge, Jimi Hendrix et le testament de Nobel.",
-  "bytes": 3072306,
-  "duration": 384
  }
 ]

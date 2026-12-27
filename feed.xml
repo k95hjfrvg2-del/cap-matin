@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sat, 26 Dec 2026 04:01:28 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 04:16:19 +0000</lastBuildDate>
+  <item>
+   <title>Dimanche 27 décembre : adieu au BHV</title>
+   <description>Le budget au Conseil constitutionnel, un bébé requin-pyjama, la fermeture du BHV, un feu d'artifice à Audierne, Darwin sur le Beagle, Peter Pan et Pasteur.</description>
+   <itunes:summary>Le budget au Conseil constitutionnel, un bébé requin-pyjama, la fermeture du BHV, un feu d'artifice à Audierne, Darwin sur le Beagle, Peter Pan et Pasteur.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-27.mp3" length="3296959" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-27</guid>
+   <pubDate>Sun, 27 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>412</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Samedi 26 décembre : héros dans l'avalanche</title>
    <description>Deux frères sauvent des skieurs en Savoie, Moitessier choisit la mer, l'encornet et la découverte du radium.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-28</guid>
    <pubDate>Sat, 28 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>383</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Vendredi 27 novembre : grand froid et thon rouge</title>
-   <description>Vague de froid en Île-de-France, impasse sur le budget de la Sécu, la BCE, une peau artificielle pour les grands brûlés, le mystère La Pérouse, le thon rouge, Jimi Hendrix et le testament de Nobel.</description>
-   <itunes:summary>Vague de froid en Île-de-France, impasse sur le budget de la Sécu, la BCE, une peau artificielle pour les grands brûlés, le mystère La Pérouse, le thon rouge, Jimi Hendrix et le testament de Nobel.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-27.mp3" length="3072306" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-27</guid>
-   <pubDate>Fri, 27 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>384</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
