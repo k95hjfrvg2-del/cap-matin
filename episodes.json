@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-28",
+  "title": "Lundi 28 décembre : la naissance du cinéma",
+  "summary": "La maison de De Gaulle classée, la Serbie élit un président, une IA pour le cœur, Tony Bullimore sauvé sous sa coque, la limande, Ravel et la première séance des frères Lumière.",
+  "bytes": 3100727,
+  "duration": 388
+ },
+ {
   "date": "2026-12-27",
   "title": "Dimanche 27 décembre : adieu au BHV",
   "summary": "Le budget au Conseil constitutionnel, un bébé requin-pyjama, la fermeture du BHV, un feu d'artifice à Audierne, Darwin sur le Beagle, Peter Pan et Pasteur.",
@@ -201,12 +208,5 @@
   "summary": "L'Espagne aux urnes, la Chaîne des Puys saluée, le naufrage du Drummond Castle, la lingue franche, C. S. Lewis, Byrd au pôle Sud et Pascal.",
   "bytes": 3085053,
   "duration": 386
- },
- {
-  "date": "2026-11-28",
-  "title": "Samedi 28 novembre : Magellan, Lully et la barbue",
-  "summary": "Violences contre les élus, sommet européen sans accord, forêts qui renaissent, Magellan découvre le Pacifique, la barbue, Lully et le vote des femmes en Nouvelle-Zélande.",
-  "bytes": 3064155,
-  "duration": 383
  }
 ]

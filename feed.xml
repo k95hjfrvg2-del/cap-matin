@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Sun, 27 Dec 2026 04:16:19 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 04:04:33 +0000</lastBuildDate>
+  <item>
+   <title>Lundi 28 décembre : la naissance du cinéma</title>
+   <description>La maison de De Gaulle classée, la Serbie élit un président, une IA pour le cœur, Tony Bullimore sauvé sous sa coque, la limande, Ravel et la première séance des frères Lumière.</description>
+   <itunes:summary>La maison de De Gaulle classée, la Serbie élit un président, une IA pour le cœur, Tony Bullimore sauvé sous sa coque, la limande, Ravel et la première séance des frères Lumière.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-28.mp3" length="3100727" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-28</guid>
+   <pubDate>Mon, 28 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>388</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Dimanche 27 décembre : adieu au BHV</title>
    <description>Le budget au Conseil constitutionnel, un bébé requin-pyjama, la fermeture du BHV, un feu d'artifice à Audierne, Darwin sur le Beagle, Peter Pan et Pasteur.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-29</guid>
    <pubDate>Sun, 29 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>386</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Samedi 28 novembre : Magellan, Lully et la barbue</title>
-   <description>Violences contre les élus, sommet européen sans accord, forêts qui renaissent, Magellan découvre le Pacifique, la barbue, Lully et le vote des femmes en Nouvelle-Zélande.</description>
-   <itunes:summary>Violences contre les élus, sommet européen sans accord, forêts qui renaissent, Magellan découvre le Pacifique, la barbue, Lully et le vote des femmes en Nouvelle-Zélande.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-28.mp3" length="3064155" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-28</guid>
-   <pubDate>Sat, 28 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>383</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
