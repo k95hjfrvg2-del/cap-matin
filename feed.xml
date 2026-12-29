@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Mon, 28 Dec 2026 04:04:33 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 04:17:09 +0000</lastBuildDate>
+  <item>
+   <title>Mardi 29 décembre : baleines, Mary Rose et Casals</title>
+   <description>Les baleines à bosse reviennent au Brésil, la Mary Rose sort de la mer, l'ormeau breton, Pablo Casals, Thomas Becket et Socrate.</description>
+   <itunes:summary>Les baleines à bosse reviennent au Brésil, la Mary Rose sort de la mer, l'ormeau breton, Pablo Casals, Thomas Becket et Socrate.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-29.mp3" length="3212949" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-29</guid>
+   <pubDate>Tue, 29 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>402</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Lundi 28 décembre : la naissance du cinéma</title>
    <description>La maison de De Gaulle classée, la Serbie élit un président, une IA pour le cœur, Tony Bullimore sauvé sous sa coque, la limande, Ravel et la première séance des frères Lumière.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-11-30</guid>
    <pubDate>Mon, 30 Nov 2026 04:00:00 +0000</pubDate>
    <itunes:duration>384</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Dimanche 29 novembre : volcans, Narnia et pôle Sud</title>
-   <description>L'Espagne aux urnes, la Chaîne des Puys saluée, le naufrage du Drummond Castle, la lingue franche, C. S. Lewis, Byrd au pôle Sud et Pascal.</description>
-   <itunes:summary>L'Espagne aux urnes, la Chaîne des Puys saluée, le naufrage du Drummond Castle, la lingue franche, C. S. Lewis, Byrd au pôle Sud et Pascal.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-11-29.mp3" length="3085053" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-11-29</guid>
-   <pubDate>Sun, 29 Nov 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>386</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

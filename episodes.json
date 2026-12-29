@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "Mardi 29 décembre : baleines, Mary Rose et Casals",
+  "summary": "Les baleines à bosse reviennent au Brésil, la Mary Rose sort de la mer, l'ormeau breton, Pablo Casals, Thomas Becket et Socrate.",
+  "bytes": 3212949,
+  "duration": 402
+ },
+ {
   "date": "2026-12-28",
   "title": "Lundi 28 décembre : la naissance du cinéma",
   "summary": "La maison de De Gaulle classée, la Serbie élit un président, une IA pour le cœur, Tony Bullimore sauvé sous sa coque, la limande, Ravel et la première séance des frères Lumière.",
@@ -201,12 +208,5 @@
   "summary": "L'Espagne vote à droite, le budget au Sénat, une peau artificielle pour les grands brûlés, Jeanne Baret autour du monde, la seiche, Oscar Wilde et le premier match de football international.",
   "bytes": 3071052,
   "duration": 384
- },
- {
-  "date": "2026-11-29",
-  "title": "Dimanche 29 novembre : volcans, Narnia et pôle Sud",
-  "summary": "L'Espagne aux urnes, la Chaîne des Puys saluée, le naufrage du Drummond Castle, la lingue franche, C. S. Lewis, Byrd au pôle Sud et Pascal.",
-  "bytes": 3085053,
-  "duration": 386
  }
 ]
