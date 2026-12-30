@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "Mercredi 30 décembre : tempête, jaguars et Kipling",
+  "summary": "Tempête attendue pour le jour de l'An, frappes américaines sur Cuba, deux frères héros dans une avalanche, le record d'Ellen MacArthur, le requin bleu, Kipling, Raspoutine et Sartre.",
+  "bytes": 3483577,
+  "duration": 435
+ },
+ {
   "date": "2026-12-29",
   "title": "Mardi 29 décembre : baleines, Mary Rose et Casals",
   "summary": "Les baleines à bosse reviennent au Brésil, la Mary Rose sort de la mer, l'ormeau breton, Pablo Casals, Thomas Becket et Socrate.",
@@ -201,12 +208,5 @@
   "summary": "Sarkozy condamné en appel, hausse du Smic, de l'eau pour des écoles du Congo, le sauvetage d'Isabelle Autissier, l'églefin et la naissance du musée d'Orsay.",
   "bytes": 3009403,
   "duration": 376
- },
- {
-  "date": "2026-11-30",
-  "title": "Lundi 30 novembre : l'Espagne bascule à droite",
-  "summary": "L'Espagne vote à droite, le budget au Sénat, une peau artificielle pour les grands brûlés, Jeanne Baret autour du monde, la seiche, Oscar Wilde et le premier match de football international.",
-  "bytes": 3071052,
-  "duration": 384
  }
 ]
