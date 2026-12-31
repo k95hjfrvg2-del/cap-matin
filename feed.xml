@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Wed, 30 Dec 2026 03:54:39 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 04:03:51 +0000</lastBuildDate>
+  <item>
+   <title>Jeudi 31 décembre : avant la tempête Éric</title>
+   <description>Derniers vœux de Macron, trêve du Nouvel An en Ukraine, un bébé requin pyjama, le phare de la Vieille et Henri Matisse.</description>
+   <itunes:summary>Derniers vœux de Macron, trêve du Nouvel An en Ukraine, un bébé requin pyjama, le phare de la Vieille et Henri Matisse.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-31.mp3" length="3108877" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2026-12-31</guid>
+   <pubDate>Thu, 31 Dec 2026 04:00:00 +0000</pubDate>
+   <itunes:duration>389</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Mercredi 30 décembre : tempête, jaguars et Kipling</title>
    <description>Tempête attendue pour le jour de l'An, frappes américaines sur Cuba, deux frères héros dans une avalanche, le record d'Ellen MacArthur, le requin bleu, Kipling, Raspoutine et Sartre.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-12-02</guid>
    <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
    <itunes:duration>413</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mardi 1er décembre : Orsay, haddock et Rosa Parks</title>
-   <description>Sarkozy condamné en appel, hausse du Smic, de l'eau pour des écoles du Congo, le sauvetage d'Isabelle Autissier, l'églefin et la naissance du musée d'Orsay.</description>
-   <itunes:summary>Sarkozy condamné en appel, hausse du Smic, de l'eau pour des écoles du Congo, le sauvetage d'Isabelle Autissier, l'églefin et la naissance du musée d'Orsay.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-01.mp3" length="3009403" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-12-01</guid>
-   <pubDate>Tue, 01 Dec 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>376</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

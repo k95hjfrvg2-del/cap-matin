@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "Jeudi 31 décembre : avant la tempête Éric",
+  "summary": "Derniers vœux de Macron, trêve du Nouvel An en Ukraine, un bébé requin pyjama, le phare de la Vieille et Henri Matisse.",
+  "bytes": 3108877,
+  "duration": 389
+ },
+ {
   "date": "2026-12-30",
   "title": "Mercredi 30 décembre : tempête, jaguars et Kipling",
   "summary": "Tempête attendue pour le jour de l'An, frappes américaines sur Cuba, deux frères héros dans une avalanche, le record d'Ellen MacArthur, le requin bleu, Kipling, Raspoutine et Sartre.",
@@ -201,12 +208,5 @@
   "summary": "Macron et la présidentielle, Kim Jong-un à Pékin, des forêts restaurées, la pointe du Raz labellisée, la Mary Celeste, la dorade rose, Maria Callas, trois films et le sacre de Napoléon.",
   "bytes": 3302183,
   "duration": 413
- },
- {
-  "date": "2026-12-01",
-  "title": "Mardi 1er décembre : Orsay, haddock et Rosa Parks",
-  "summary": "Sarkozy condamné en appel, hausse du Smic, de l'eau pour des écoles du Congo, le sauvetage d'Isabelle Autissier, l'églefin et la naissance du musée d'Orsay.",
-  "bytes": 3009403,
-  "duration": 376
  }
 ]
