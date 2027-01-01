@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Thu, 31 Dec 2026 04:03:51 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 03:54:50 +0000</lastBuildDate>
+  <item>
+   <title>Vendredi 1er janvier : Éric ouvre l'année</title>
+   <description>Tempête Éric, derniers vœux de Macron, astronautes réparateurs, le naufrage du Drummond Castle, le sar commun, Maurice Béjart, l'indépendance d'Haïti et Simone Weil.</description>
+   <itunes:summary>Tempête Éric, derniers vœux de Macron, astronautes réparateurs, le naufrage du Drummond Castle, le sar commun, Maurice Béjart, l'indépendance d'Haïti et Simone Weil.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2027-01-01.mp3" length="3378879" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2027-01-01</guid>
+   <pubDate>Fri, 01 Jan 2027 04:00:00 +0000</pubDate>
+   <itunes:duration>422</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Jeudi 31 décembre : avant la tempête Éric</title>
    <description>Derniers vœux de Macron, trêve du Nouvel An en Ukraine, un bébé requin pyjama, le phare de la Vieille et Henri Matisse.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-12-03</guid>
    <pubDate>Thu, 03 Dec 2026 04:00:00 +0000</pubDate>
    <itunes:duration>380</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Mercredi 2 décembre : le mystère de la Mary Celeste</title>
-   <description>Macron et la présidentielle, Kim Jong-un à Pékin, des forêts restaurées, la pointe du Raz labellisée, la Mary Celeste, la dorade rose, Maria Callas, trois films et le sacre de Napoléon.</description>
-   <itunes:summary>Macron et la présidentielle, Kim Jong-un à Pékin, des forêts restaurées, la pointe du Raz labellisée, la Mary Celeste, la dorade rose, Maria Callas, trois films et le sacre de Napoléon.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-02.mp3" length="3302183" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-12-02</guid>
-   <pubDate>Wed, 02 Dec 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>413</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

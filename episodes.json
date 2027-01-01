@@ -1,5 +1,12 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Vendredi 1er janvier : Éric ouvre l'année",
+  "summary": "Tempête Éric, derniers vœux de Macron, astronautes réparateurs, le naufrage du Drummond Castle, le sar commun, Maurice Béjart, l'indépendance d'Haïti et Simone Weil.",
+  "bytes": 3378879,
+  "duration": 422
+ },
+ {
   "date": "2026-12-31",
   "title": "Jeudi 31 décembre : avant la tempête Éric",
   "summary": "Derniers vœux de Macron, trêve du Nouvel An en Ukraine, un bébé requin pyjama, le phare de la Vieille et Henri Matisse.",
@@ -201,12 +208,5 @@
   "summary": "Le jour de naissance de Pépé, le budget au Sénat, Israël, un gène du lichen contre la sécheresse, Benjamin Lacombe à Paris, le Belem sauvé de la montagne Pelée, le saumon atlantique, Joseph Conrad, la première greffe de cœur et La Bruyère.",
   "bytes": 3043466,
   "duration": 380
- },
- {
-  "date": "2026-12-02",
-  "title": "Mercredi 2 décembre : le mystère de la Mary Celeste",
-  "summary": "Macron et la présidentielle, Kim Jong-un à Pékin, des forêts restaurées, la pointe du Raz labellisée, la Mary Celeste, la dorade rose, Maria Callas, trois films et le sacre de Napoléon.",
-  "bytes": 3302183,
-  "duration": 413
  }
 ]
