@@ -13,7 +13,18 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:owner><itunes:name>Cap Matin</itunes:name><itunes:email>podcast@users.noreply.github.com</itunes:email></itunes:owner>
-  <lastBuildDate>Fri, 01 Jan 2027 03:54:50 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 04:00:13 +0000</lastBuildDate>
+  <item>
+   <title>Samedi 2 janvier : après la tempête Éric</title>
+   <description>Le bilan de la tempête Éric, la légende du Vengeur du Peuple au large d'Ouessant, la grande castagnole, Isaac Asimov, la chute de Grenade et Diogène face à Alexandre.</description>
+   <itunes:summary>Le bilan de la tempête Éric, la légende du Vengeur du Peuple au large d'Ouessant, la grande castagnole, Isaac Asimov, la chute de Grenade et Diogène face à Alexandre.</itunes:summary>
+   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2027-01-02.mp3" length="3277314" type="audio/mpeg"/>
+   <guid isPermaLink="false">cap-matin-2027-01-02</guid>
+   <pubDate>Sat, 02 Jan 2027 04:00:00 +0000</pubDate>
+   <itunes:duration>410</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vendredi 1er janvier : Éric ouvre l'année</title>
    <description>Tempête Éric, derniers vœux de Macron, astronautes réparateurs, le naufrage du Drummond Castle, le sar commun, Maurice Béjart, l'indépendance d'Haïti et Simone Weil.</description>
@@ -330,17 +341,6 @@
    <guid isPermaLink="false">cap-matin-2026-12-04</guid>
    <pubDate>Fri, 04 Dec 2026 04:00:00 +0000</pubDate>
    <itunes:duration>381</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Jeudi 3 décembre : le Belem et le saumon</title>
-   <description>Le jour de naissance de Pépé, le budget au Sénat, Israël, un gène du lichen contre la sécheresse, Benjamin Lacombe à Paris, le Belem sauvé de la montagne Pelée, le saumon atlantique, Joseph Conrad, la première greffe de cœur et La Bruyère.</description>
-   <itunes:summary>Le jour de naissance de Pépé, le budget au Sénat, Israël, un gène du lichen contre la sécheresse, Benjamin Lacombe à Paris, le Belem sauvé de la montagne Pelée, le saumon atlantique, Joseph Conrad, la première greffe de cœur et La Bruyère.</itunes:summary>
-   <enclosure url="https://k95hjfrvg2-del.github.io/cap-matin/episodes/2026-12-03.mp3" length="3043466" type="audio/mpeg"/>
-   <guid isPermaLink="false">cap-matin-2026-12-03</guid>
-   <pubDate>Thu, 03 Dec 2026 04:00:00 +0000</pubDate>
-   <itunes:duration>380</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
